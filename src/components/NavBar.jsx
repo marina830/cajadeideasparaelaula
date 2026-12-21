@@ -1,28 +1,33 @@
-import { NavLink } from "react-router-dom";
-import CartWidget from "./CartWidget";
+import { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 import SearchBar from "./SearchBar";
+import { CATEGORIAS } from "../data/recursos";
 
-export default function NavBar({ onToggleCart, cartCount }) {
+export default function NavBar() {
+  const [abierto, setAbierto] = useState(false);
+  const cerrar = () => setAbierto(false);
+
   return (
     <header className="nav">
       <div className="container nav__wrap">
-        <div className="brand">
-          <span className="logo">{`{ }`}</span>
-          <strong>Caja de Ideas para el Aula</strong>
-        </div>
+        <Link to="/" className="marca" onClick={cerrar}>
+          <span className="marca__foco" aria-hidden="true">💡</span>
+          <span>Aula <b>Encendida</b></span>
+        </Link>
 
-        <nav className="nav__links" style={{ alignItems: "center" }}>
-          <NavLink to="/">Inicio</NavLink>
-          <NavLink to="/categoria/novedades">Novedades</NavLink>
-          <NavLink to="/categoria/secuencias">Secuencias</NavLink>
-          <NavLink to="/categoria/proyectos">Proyectos</NavLink>
-          <NavLink to="/categoria/efemerides">Efemérides</NavLink>
+        <button className="nav__menu" aria-label="Abrir menú" aria-expanded={abierto} onClick={() => setAbierto((v) => !v)}>
+          ☰
+        </button>
+
+        <nav className={`nav__links ${abierto ? "nav__links--abierto" : ""}`}>
+          <NavLink to="/recursos" onClick={cerrar}>Todos los recursos</NavLink>
+          {CATEGORIAS.map((c) => (
+            <NavLink key={c.id} to={`/categoria/${c.id}`} onClick={cerrar}>{c.nombre}</NavLink>
+          ))}
+          <NavLink to="/sobre-mi" onClick={cerrar}>Sobre mí</NavLink>
         </nav>
 
-        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-          <SearchBar />
-          <CartWidget count={cartCount} onToggle={onToggleCart} />
-        </div>
+        <SearchBar />
       </div>
     </header>
   );

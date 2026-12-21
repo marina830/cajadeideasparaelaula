@@ -2,28 +2,27 @@ import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
 export default function SearchBar() {
-  const [term, setTerm] = useState("");
+  const [termino, setTermino] = useState("");
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
-  const onSubmit = (e) => {
+  const buscar = (e) => {
     e.preventDefault();
-    const q = term.trim();
-    // si estoy en /categoria/... mantengo; si no, voy a /
-    const base = pathname.startsWith("/categoria/") ? pathname : "/";
-    navigate(q ? `${base}?q=${encodeURIComponent(q)}` : base);
+    const q = termino.trim();
+    const destino = pathname.startsWith("/categoria/") ? pathname : "/recursos";
+    navigate(q ? `${destino}?q=${encodeURIComponent(q)}` : destino);
   };
 
   return (
-    <form onSubmit={onSubmit} style={{ display: "flex", gap: 8 }}>
+    <form className="buscador" onSubmit={buscar} role="search">
       <input
         type="search"
-        placeholder="¿Qué estás buscando?"
-        value={term}
-        onChange={(e) => setTerm(e.target.value)}
-        style={{ border: "1px solid #0002", borderRadius: 12, padding: "8px 12px", width: 260 }}
+        placeholder="Buscar…"
+        aria-label="Buscar un recurso"
+        value={termino}
+        onChange={(e) => setTermino(e.target.value)}
       />
-      <button className="btn">Buscar</button>
+      <button className="btn" type="submit">Buscar</button>
     </form>
   );
 }
