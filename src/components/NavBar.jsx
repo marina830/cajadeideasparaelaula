@@ -20,7 +20,7 @@ export default function NavBar() {
         </button>
 
         <nav className={`nav__links ${abierto ? "nav__links--abierto" : ""}`}>
-          <NavLink to="/recursos" onClick={cerrar}>Todos los recursos</NavLink>
+          <NavLink to="/recursos" onClick={cerrar}>Recursos</NavLink>
           {CATEGORIAS.map((c) => (
             <NavLink key={c.id} to={`/categoria/${c.id}`} onClick={cerrar}>{c.nombre}</NavLink>
           ))}

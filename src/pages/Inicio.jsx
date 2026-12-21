@@ -23,7 +23,7 @@ export default function Inicio() {
             </p>
             <div className="portada__acciones">
               <Link className="btn btn--primario" to="/recursos">Ver los recursos</Link>
-              <a className="btn btn--claro" href={REDES.instagram} target="_blank" rel="noreferrer">Seguime en Instagram</a>
+              <a className="btn" href={REDES.instagram} target="_blank" rel="noreferrer">Seguime en Instagram</a>
             </div>
           </div>
           <img className="portada__foto" src={`${base}img/marina-docente.jpg`} alt="La docente de Aula Encendida" />

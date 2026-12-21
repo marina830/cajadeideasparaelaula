@@ -16,7 +16,7 @@
 //   fuentes    aval teórico (opcional)
 
 export const CATEGORIAS = [
-  { id: "reels", nombre: "Del reel al aula", descripcion: "El material de cada video, listo para usar.", imagen: "reels/ia-sin-miedo-01.jpg" },
+  { id: "reels", nombre: "Del reel al aula", descripcion: "El material de cada video, listo para usar.", imagen: "reels/ia-sin-miedo-01-red.jpg" },
   { id: "secuencias", nombre: "Secuencias", descripcion: "Secuencias didácticas paso a paso.", imagen: "secuencias.jpg" },
   { id: "proyectos", nombre: "Proyectos", descripcion: "Proyectos para trabajar con todo el grupo.", imagen: "proyectos.jpg" },
   { id: "efemerides", nombre: "Efemérides", descripcion: "Fechas del calendario escolar, mes a mes.", imagen: "efemerides.jpg" },
@@ -26,17 +26,17 @@ export const CATEGORIAS = [
 export const RECURSOS = [
   {
     id: "ia-sin-miedo-01",
-    titulo: "IA sin miedo #1: Antes de creerle a la IA",
+    titulo: "IA sin miedo N.º 1: Leer con criterio lo que dice la IA",
     categoria: "reels",
     nivel: "Todos los niveles",
     resumen:
-      "Guía rápida para docentes: qué es la IA, por qué a veces “alucina” y tres preguntas para hacerte antes de confiar en un resultado.",
+      "Ficha pedagógica para interpretar los resultados de una plataforma de IA sin delegar en ella el juicio pedagógico.",
     detalle: [
-      "Qué es la IA, explicado sin tecnicismos y con un ejemplo cotidiano.",
-      "Qué es una “alucinación” y por qué siempre hay que revisar.",
-      "Tres preguntas antes de confiar en lo que dice una plataforma.",
-      "Ficha para comparar el dato de la plataforma con lo que observás en clase.",
-      "Actividad para el aula: “Detectives de alucinaciones”.",
+      "Conceptos clave: sistema de IA, IA generativa, “alucinación” y supervisión humana.",
+      "Tres preguntas para evaluar un resultado antes de confiar en él.",
+      "Un caso para analizar: el diagnóstico de “baja comprensión”.",
+      "Propuesta para el aula: “Verificar antes de creer” (2.º ciclo y secundaria).",
+      "Registro docente y preguntas para el intercambio entre colegas.",
     ],
     imagen: "reels/ia-sin-miedo-01.jpg",
     archivo: "ia-sin-miedo-01-guia.pdf",
@@ -45,7 +45,8 @@ export const RECURSOS = [
     destacado: true,
     fuentes: [
       "Gobierno de Córdoba (2025). Guía TecnoPresente para docentes: Inteligencia artificial en la escuela.",
-      "UNESCO (2023). Guía para el uso de IA generativa en educación e investigación.",
+      "OCDE (2024). Definición actualizada de sistema de IA.",
+      "UNESCO (2024). Guía para el uso de IA generativa en educación e investigación.",
     ],
   },
 
