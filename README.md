@@ -46,3 +46,11 @@ public/img/     Imágenes de los materiales
 ## Autora
 
 Marina Moreno, docente de primaria en Córdoba, Argentina.
+
+## Aula Encendida: cómo sumar un recurso
+
+1. Poné el PDF en `public/recursos/` y la imagen en `public/img/`.
+2. Abrí `src/data/recursos.js`, copiá un bloque de la lista `RECURSOS` y cambiá los datos.
+3. Probalo con `npm run dev` y publicalo con `npm run deploy`.
+
+El catálogo ya no usa Firebase: todo está en ese archivo, así que no hay que pagar ni configurar nada.
