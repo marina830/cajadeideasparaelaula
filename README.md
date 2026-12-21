@@ -1,12 +1,50 @@
-# React + Vite
+# Caja de Ideas para el Aula
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tienda online de materiales didácticos para docentes de primaria: novedades, secuencias, proyectos y efemérides.
 
-Currently, two official plugins are available:
+**Sitio publicado:** https://marina830.github.io/cajadeideasparaelaula/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Proyecto final del curso de React de Coderhouse.
 
-## Expanding the ESLint configuration
+## Qué se puede hacer
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Ver el catálogo completo o filtrado por categoría.
+- Buscar materiales por nombre.
+- Ver el detalle de cada material y elegir la cantidad.
+- Armar un carrito (sumar, restar, eliminar, vaciar).
+- Confirmar la compra con nombre, email y teléfono. La orden se guarda en Firebase y se muestra su número.
+
+## Tecnologías
+
+- React 19 y Vite
+- React Router (HashRouter, para que funcione en GitHub Pages)
+- Context API para el carrito
+- Firebase Firestore (colecciones `productos` y `orders`)
+- GitHub Pages para la publicación
+
+## Cómo correrlo en tu computadora
+
+```bash
+npm install
+npm run dev
+```
+
+Para publicar una nueva versión en GitHub Pages:
+
+```bash
+npm run deploy
+```
+
+## Estructura
+
+```
+src/
+  components/   NavBar, ItemListContainer, ItemDetailContainer, Checkout...
+  context/      Carrito (CartContext.jsx y useCart.js)
+  services/     Conexión con Firebase y lectura de productos
+public/img/     Imágenes de los materiales
+```
+
+## Autora
+
+Marina Moreno, docente de primaria en Córdoba, Argentina.

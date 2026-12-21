@@ -1,5 +1,5 @@
 import ItemCard from "./ItemCard";
-import { useCart } from "../context/CartContext";   //  tomamos el carrito del contexto
+import { useCart } from "../context/useCart.js";   //  tomamos el carrito del contexto
 
 export default function ItemList({ items, base }) {  //  sacamos addToCart de las props
   const { addToCart } = useCart();                   //  obtenemos la función del contexto

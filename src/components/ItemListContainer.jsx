@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { getProducts } from "../services/products";      // <- Firestore
-import { useCart } from "../context/CartContext";        // <- contexto
+import { useCart } from "../context/useCart.js";        // <- contexto
 import ItemList from "./ItemList";
 
 export default function ItemListContainer({ base }) {    // <- quitamos addToCart
