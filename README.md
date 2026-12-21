@@ -29,11 +29,9 @@ npm install
 npm run dev
 ```
 
-Para publicar una nueva versión en GitHub Pages:
+## Publicación
 
-```bash
-npm run deploy
-```
+Cada vez que se aprueba un cambio en `main`, GitHub Actions revisa el código, compila el sitio y lo publica solo en GitHub Pages (`.github/workflows/publicar.yml`). También se puede publicar a mano desde la pestaña **Actions** con **Run workflow**, o con `npm run deploy`.
 
 ## Estructura
 
