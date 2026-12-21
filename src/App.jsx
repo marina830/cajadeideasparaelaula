@@ -1,6 +1,6 @@
 // src/App.jsx
 import { Routes, Route, Link } from "react-router-dom";
-import { useCart } from "./context/CartContext.jsx";
+import { useCart } from "./context/useCart.js";
 import NavBar from "./components/NavBar";
 import ItemListContainer from "./components/ItemListContainer";
 import ItemDetailContainer from "./components/ItemDetailContainer";

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { getProductById } from "../services/products";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../context/useCart.js";
 import ItemDetail from "./ItemDetail";
 
 export default function ItemDetailContainer({ base }) {
